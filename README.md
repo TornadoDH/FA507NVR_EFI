@@ -6,6 +6,9 @@
 > 🚧 **Work in Progress** – This guide will evolve as testing progresses.
 
 ---
+SCREENSHOT
+
+<img width="1920" height="1080" alt="Image 13-12-2026 at 10 15 PM" src="https://github.com/user-attachments/assets/396e7c25-3f8d-47a3-ab3e-7dfbba4da2c1" />
 
 ## Project Status
 
