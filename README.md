@@ -1,5 +1,5 @@
 
-# Hackintosh EFI – ASUS TUF A15 (Ryzen 5 4600H & GTX 1650)
+# Hackintosh EFI – ASUS TUF A15 (Ryzen 7 7435HS & RTX 4060)
 
 💻 OpenCore EFI for running **macOS** on an **ASUS TUF A15** laptop with **Ryzen 7 7435HS** and **RTX 4060**.  
 
